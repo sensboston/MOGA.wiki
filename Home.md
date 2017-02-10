@@ -1,4 +1,5 @@
 This simple and lightweight library will add "native" support of MOGA Bluetooth game controllers to your app.
+
 ![](http://senssoft.com/img/MOGA.jpg)
 
 Library was tested with good and inexpensive [MOGA Mobile controller](https://www.amazon.com/gp/product/B0096L2SJ0/?tag=wpcentral00-20&ascsubtag=UUwpUvbUpU3563135); it also should work with the other MOGA game controllers.
